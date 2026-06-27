@@ -21,16 +21,20 @@ def calculate_credit(money, sum_debt):
     index = sum_debt / money * 100
 
     if money < sum_debt or money == 0:
-        return "Відмовлено: некоректний дохід"
+        return False
     elif index > 40:
-        return "Відмовлено: високе кредитне навантаження"
+        return False
     else:
-        return "Схвалено"
+        return True
 
 income = 40000
 debt = 18000
 
-result = calculate_credit(income, debt)
+# result = calculate_credit(income, debt)
+#
+# print(result)
 
-print(result)
-
+if calculate_credit(income, debt):
+    print("can get loan")
+else:
+    print("no")
