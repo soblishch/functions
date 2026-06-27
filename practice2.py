@@ -7,17 +7,31 @@
 
 
 
-BASE_DISCOUNT = 0.05
+# BASE_DISCOUNT = 0.05
+#
+# def calculate_discount(price):
+#     discount = price - price * BASE_DISCOUNT
+#     return discount
+#
+# def calculate_discount_vip(price):
+#     vip_discount = 0.2
+#     discount = price - price * vip_discount
+#     return discount
+#
+#
+# print(calculate_discount(100))
+# print(calculate_discount_vip(100))
 
-def calculate_discount(price):
-    discount = price - price * BASE_DISCOUNT
-    return discount
-
-def calculate_discount_vip(price):
-    vip_discount = 0.2
-    discount = price - price * vip_discount
-    return discount
+# multiply =  lambda x: x*2
+#
+# double_two = multiply(2)
+# print(double_two)
 
 
-print(calculate_discount(100))
-print(calculate_discount_vip(100))
+# transactions_uah = [1200, 450, 890, 15000, 320, 50]
+# transactions_usd = list(map(lambda t: round(t/41.5, 2), transactions_uah))
+# print(transactions_usd)
+
+raw_salaries = ["  1500", "2300 ", "  1850  ", "4000"]
+clear_salaries = list(map(lambda s: int(s.strip()), raw_salaries))
+print(*clear_salaries)
